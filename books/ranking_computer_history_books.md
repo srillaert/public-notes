@@ -3,7 +3,7 @@
 From my most favorite to the least :
 1. [The dream machine](the_dream_machine.md)
 1. [One Jump Ahead](one_jump_ahead.md)
-1. Hackers
+1. [Hackers](hackers.md)
 1. [Abstracting away the machine](abstracting_away_the_machine.md)
 1. [Unix: A History and a Memoir](unix_a_history_and_a_memoir.md)
 1. [Computing in the Middle Ages](computing_in_the_middle_ages.md)
