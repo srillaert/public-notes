@@ -2,7 +2,7 @@
 Wilderness Hiking as Spiritual Practice  
 by Belden C. Lane  
 published 2015 by Oxford University Press  
-read 2026-10
+read 2026-10-19
 
 Belden Lane is professor emeritus of Theological Studies at Saint Louis University, a Jesuit university in St. Louis, Missouri.
 
@@ -43,4 +43,9 @@ p.73
 
 p.80
 > He [Søren Kierkegaard] said if Luther found it necessary to leave the monastery in the sixteenth century, "the first and foremost duty" of the church today is to return to it. When you're immersed in the mass culture of the modern age, taking seriously a personal spiritual practive becomes the highest priority. It isn't accidental that Kierkegaard employed the pseudonym "Johannes Climacus" in writing some of his most important works. The nom de plume of this seventh-century desert monk allowed him to write from the perspective of a wilderness ascetic inviting personal risk. To be human, he avowed, is to accept the dread of one's aloneness before God.
+> — Belden Lane
+
+#### Chapter 11. Dying: Mudlick Mountain Trail and The Cloud of Unknowing
+p.148
+> In my experience, wilderness itself is able to occasion the forgetfulness of self and petty distractions that the medieval monk sought most to achieve. Far from being just another wordly distraction, wilderness bears a monastic quality of its own. It has an uncanny power to check the ego and quiet the soul.
 > — Belden Lane
