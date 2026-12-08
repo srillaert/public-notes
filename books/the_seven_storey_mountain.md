@@ -38,7 +38,7 @@ p.400
 
 p.414
 > *Vita contemplativa simpliciter est melior quam activa.*
-> The contemplative life is, absolutely speaking, more perfect than the active life.
+> The contemplative life is, in itself, better than the active life.
 > — Saint Thomas, Summa Theologiae
 
 p.419
