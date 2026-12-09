@@ -3,6 +3,11 @@ by Thomas Merton
 published 1948 by Barcourt, Brace and Company, Inc.  
 read 2026-12-03
 
+## Background information about the book :
+> ... he [Thomas Merton] "was trying to tone down" the original draft for the [Trappist] censors, who had criticized it severely, especially the account of his years at Clare College (Cambridge University) during which he became the father of an illegitimate son. After his guardian in England learned about this, he advised his ward, both of whose parents were dead, to leave Cambridge and forget his hopes of a career in the diplomatic service.
+> "... I [Thomas Merton] believe there was at least one section that I *tossed out deliberately, and made sure that nothing was left of it in any manuscript*" (italics mine). He is refering of course to the trouble he got into at Cambridge, about which I [Robert Giroux] and almost everyone else knew nothing until 1972 when Edward Rice published his book, *The Man in the Sycamore Tree*.
+> — Robert Giroux article "Editing The Seven Storey Mountain" in America on Oct. 22, 1988.
+
 ## Quotations :
 
 p.23
