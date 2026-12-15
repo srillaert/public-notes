@@ -6,9 +6,20 @@ first published 1990 in the United States of America by John Wiley & Sons, Inc.
 
 My favorite book on mathematics.
 
-## Quotations :
+## Chapters
 
 ### Chapter 11. The Non-Denumerability of the Continuum (1874)
+Georg Cantor was a doctorate student of Karl Weierstrass at the University of Berlin.
+Weierstrass played a fundamental role in establishing the rigorous foundations of calculus.
+Cantor's research into the finer points of mathematical analysis led him to consider the intrinsic differences among sets of numbers.
+
+#### Two fundamental premises of Cantor :
+1) Cantor recognized that comparing the sizes of sets does not require counting their elements; one only needs to establish a one-to-one correspondence between them.
+The notion of having the same cardinality is the more fundamental concept, counting is the more advanced one.
+**Definition** : "Two sets M and N have equal cardinality if there exists a one-to-one correspondence between them."
+	- This definition does not require that the sets are finite.
+2) For Cantor, infinity was a solid mathematical concept. This in contract to his predecessors, like Gauss, who regarded infinity merely as a figure of speech and rejected the notion of the *completed infinite*.
+
 p.266
 > The algebraic numbers are spotted over the plane like stars against a black sky;
 > the dense blackness is the firmament of the transcendentals.
