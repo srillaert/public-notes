@@ -9,7 +9,7 @@ read 2026-10-28
 
 Read only the sections of the book concerning the Carthusians and la Grande Chartreuse, namely the introduction and chapter V.
 
-## Quotations :
+## Quotations
 
 ### Introduction
 p.14  

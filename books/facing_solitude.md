@@ -3,7 +3,7 @@
 by Johannes M Schwarz  
 published 2026  
 
-## Quotations :
+## Quotations
 p.38
 > This French delicacy [fromage blanc], which falls somewhere between yogurt, quark, and skyr, is, as loyal readers know, the staple food on my routes through France. On the Via Columbani, which had me wander 2,500 miles through that country, I ate three-quarters of my body weight from 2-pound tubs.
 

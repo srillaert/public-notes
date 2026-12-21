@@ -6,7 +6,7 @@ read 2026-10-19
 
 Belden Lane is professor emeritus of Theological Studies at Saint Louis University, a Jesuit university in St. Louis, Missouri.
 
-## Quotations :
+## Quotations
 
 ### Opening epigraphs
 > All truly great thoughts are conceived by walking.

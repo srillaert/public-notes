@@ -11,7 +11,7 @@ Diat visited 8 monasteries in France of different monastic orders. For each of t
 
 A documentary exploring similar themes is *Outside the city* about the Trappist monks of Mount St Bernard Abbey. Erik Varden, who appears as the abbot, also co-wrote a book with Nicolas Diat.
 
-## Quotations :
+## Quotations
 I have included only quotations describing the Carthusian monastic life.
 
 ### Chapter VIII. The Deaths of the Recluses *The Grande Chartreuse Monastery*
