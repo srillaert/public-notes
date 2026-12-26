@@ -23,7 +23,7 @@ The notion of having the same cardinality is the more fundamental concept, count
 2) **The completed infinite is a valid mathematical concept**
 For Cantor, infinity was a solid mathematical concept. This in contract to his predecessors, like Gauss, who regarded infinity merely as a figure of speech and rejected the notion of the *completed infinite*.
 
-For example, there is a one-to-one correspondence between ℕ = { 1, 2, 3, ...}, the set of natural numbers, and E = {2, 4, 6, ...}, the set of even natural numbers.
+For example, there is a one-to-one correspondence between ℕ = { 1, 2, 3, ...}, the set of natural numbers, and E = { 2, 4, 6, ...}, the set of even natural numbers.
 Likewise, between ℕ and ℤ = {..., -3, -2, -1, 0, 1, 2, 3, ...}, the set of all integers.
 ℕ  1  2  3  4  5  6  7
 ℤ  0  1 -1  2 -2  3 -3
